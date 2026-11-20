@@ -177,6 +177,7 @@ export async function fetchLibraryRows(userId: number, isAdmin: boolean, authTok
 
         rowsByCategory.get(item.category)?.cards.push({
             duration_seconds: item.duration_seconds,
+            language: item.language,
             title: item.title,
             image: item.thumbnail_url ? libraryAssetUrl(item.id, "image", userId, authToken) : "",
             link: libraryAssetUrl(item.id, "content", userId, authToken),
@@ -188,9 +189,9 @@ export async function fetchLibraryRows(userId: number, isAdmin: boolean, authTok
     return Array.from(rowsByCategory.values());
 }
 
-export async function fetchLibraryCategories(userId: number, isAdmin: boolean): Promise<LibraryCategorySummary[]> {
+export async function fetchLibraryCategories(userId: number, isAdmin: boolean, language?: string): Promise<LibraryCategorySummary[]> {
     const accessiblePlanIds = await getAccessiblePlanIds(userId, isAdmin);
-    const categories = await getLibraryCategories(accessiblePlanIds);
+    const categories = await getLibraryCategories(accessiblePlanIds, language);
     return categories.map((category) => ({
         title: category.category,
         item_count: Number(category.item_count),
@@ -205,14 +206,16 @@ export async function fetchPaginatedLibraryItems(
     limit: number,
     category?: string,
     search?: string,
+    language?: string,
 ): Promise<PaginatedLibraryResult> {
     const accessiblePlanIds = await getAccessiblePlanIds(userId, isAdmin);
-    const result = await getPaginatedLibraryItems(page, limit, category, accessiblePlanIds, search);
+    const result = await getPaginatedLibraryItems(page, limit, category, accessiblePlanIds, search, language);
     const totalPages = Math.ceil(result.total / limit);
 
     return {
         items: result.items.map((item) => ({
             duration_seconds: item.duration_seconds,
+            language: item.language,
             title: item.title,
             image: item.thumbnail_url ? libraryAssetUrl(item.id, "image", userId, authToken) : "",
             link: libraryAssetUrl(item.id, "content", userId, authToken),
@@ -328,6 +331,9 @@ function parseEbookFile(value: unknown): LibraryItemImportPayload[] {
             rows.push({
                 duration_seconds: typeof item.duration_seconds === "number" && Number.isFinite(item.duration_seconds) && item.duration_seconds >= 0
                     ? item.duration_seconds : null,
+                language: typeof item.language === "string" && /^[a-z]{2}$/i.test(item.language)
+                    ? item.language.toLowerCase()
+                    : null,
                 plan_ids: Array.isArray(item.plan_ids ?? item.plan_id)
                     ? (item.plan_ids ?? item.plan_id ?? []).filter((id): id is number => Number.isInteger(id) && id > 0)
                     : [],

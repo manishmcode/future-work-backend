@@ -30,6 +30,7 @@ const LIBRARY_COLUMNS = [
     "category",
     "thumbnail_url",
     "content_url",
+    "language",
     "is_active",
     "sort_order",
     "duration_seconds",
@@ -69,7 +70,16 @@ export async function getLibraryItemById(id: number): Promise<LibraryItem | unde
         .first();
 }
 
-export async function getLibraryCategories(accessiblePlanIds?: number[]): Promise<Array<{ category: string; item_count: string }>> {
+// Items without a stored language are treated as English.
+function applyLanguageFilter(
+    query: { whereRaw: (sql: string, bindings?: unknown[]) => unknown },
+    language?: string,
+): void {
+    if (!language) return;
+    query.whereRaw("(language = ? OR (? = 'en' AND language IS NULL))", [language, language]);
+}
+
+export async function getLibraryCategories(accessiblePlanIds?: number[], language?: string): Promise<Array<{ category: string; item_count: string }>> {
     const query = db(LIBRARY_TABLE)
         .select("category")
         .count<{ category: string; item_count: string }[]>("id as item_count")
@@ -82,6 +92,7 @@ export async function getLibraryCategories(accessiblePlanIds?: number[]): Promis
         .orderByRaw("MIN(sort_order) ASC");
 
     applyPlanAccessFilter(query, accessiblePlanIds);
+    applyLanguageFilter(query, language);
 
     return query;
 }
@@ -92,10 +103,12 @@ export async function getPaginatedLibraryItems(
     category?: string,
     accessiblePlanIds?: number[],
     search?: string,
+    language?: string,
 ): Promise<{ items: LibraryItem[]; total: number }> {
     const baseQuery = db<LibraryItem>(LIBRARY_TABLE).where({ is_active: true });
 
     applyPlanAccessFilter(baseQuery, accessiblePlanIds);
+    applyLanguageFilter(baseQuery, language);
 
     if (category) {
         baseQuery.andWhere({ category });
@@ -106,7 +119,8 @@ export async function getPaginatedLibraryItems(
     }
 
     const orderedQuery = baseQuery.clone().select([...LIBRARY_COLUMNS]);
-    if (!category) {
+    // English keeps its curated mix; other languages list lessons grouped by course (sort_order).
+    if (!category && (!language || language === "en")) {
         const normalizedCategory = "regexp_replace(lower(category), '[^a-z0-9]', '', 'g')";
         orderedQuery
             .orderByRaw(

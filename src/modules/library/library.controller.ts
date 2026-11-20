@@ -4,7 +4,7 @@ import { NextFunction, Request, Response } from "express";
 import { AppError } from "../../common/errors/app-error";
 import { AuthRequest } from "../../common/middlewares/auth.middleware";
 import { sendSuccess } from "../../common/utils/api-response";
-import { libraryItemsQuerySchema, signedLibraryAssetParamsSchema } from "./library.schemas";
+import { libraryCategoriesQuerySchema, libraryItemsQuerySchema, signedLibraryAssetParamsSchema } from "./library.schemas";
 import {
     fetchLibraryCategories,
     fetchLibraryRows,
@@ -54,7 +54,11 @@ export async function getLibraryCategoriesController(
         if (!userId) throw new AppError("Unauthorized", 401);
 
         console.log("[library.categories] Fetching active library categories");
-        const result = await fetchLibraryCategories(userId, req.authUser?.isAdmin === true);
+        const parsedQuery = libraryCategoriesQuerySchema.safeParse(req.query);
+        if (!parsedQuery.success) {
+            throw new AppError(parsedQuery.error.issues.map((issue) => issue.message).join(", "), 422);
+        }
+        const result = await fetchLibraryCategories(userId, req.authUser?.isAdmin === true, parsedQuery.data.language);
         console.log("[library.categories] Categories retrieved", {
             categories: result.length,
             items: result.reduce((total, category) => total + category.item_count, 0),
@@ -94,6 +98,7 @@ export async function getPaginatedLibraryItemsController(
             parsed.data.limit,
             parsed.data.category,
             parsed.data.search,
+            parsed.data.language,
         );
 
         console.log("[library.items] Paginated items retrieved", {
