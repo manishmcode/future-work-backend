@@ -229,6 +229,42 @@ export async function updateSubscriptionStatusAndPaymentStatusById(
         });
 }
 
+/** Apply a provider lifecycle event and keep users.plan_id aligned with remaining active subscriptions. */
+export async function applyProviderSubscriptionStatus(
+    id: number,
+    status: "active" | "failed" | "paused" | "cancelled",
+): Promise<void> {
+    await db.transaction(async (trx) => {
+        const subscription = await trx<Subscription>(SUBSCRIPTIONS_TABLE)
+            .where({ id })
+            .forUpdate()
+            .first();
+        if (!subscription) return;
+
+        const now = new Date();
+        const values: Record<string, unknown> = {
+            status,
+            payment_status: status,
+            updated_at: now,
+        };
+        if (status === "cancelled") {
+            values.cancelled_at = now;
+            values.ends_at = now;
+        }
+
+        await trx<Subscription>(SUBSCRIPTIONS_TABLE).where({ id }).update(values);
+
+        const activeSubscription = await trx<Subscription>(SUBSCRIPTIONS_TABLE)
+            .where({ user_id: subscription.user_id, status: "active", payment_status: "active" })
+            .orderBy("created_at", "desc")
+            .first();
+        await trx("users").where({ id: subscription.user_id }).update({
+            plan_id: activeSubscription?.plan_id ?? null,
+            updated_at: now,
+        });
+    });
+}
+
 export async function updateSubscriptionWithCatalystData(
     id: number,
     updates: Partial<Pick<Subscription, "catalyst_subscription_id" | "catalyst_transaction_id" | "iban_last4" | "currency" | "billing_frequency">>,
