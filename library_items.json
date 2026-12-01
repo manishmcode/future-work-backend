@@ -1,74 +1,1663 @@
 {
-  "Social Media Growth Essentials": [
-    { "title": "Why You Need a Social Media Marketing Strategy", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module1/video01.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module1/1.webp", "plan_ids": [1], "sort_order": 0 },
-    { "title": "How to Use Social Media Marketing to Gain Followers", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module2/video02.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module2/2.webp", "plan_ids": [1], "sort_order": 1 },
-    { "title": "Top 6 Benefits to Social Media Marketing", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module3/video03.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module3/3.webp", "plan_ids": [1], "sort_order": 2 },
-    { "title": "8 Secrets to Quality Social Media Marketing", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module4/video04.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module4/4.webp", "plan_ids": [1], "sort_order": 3 },
-    { "title": "How to Check if Your Social Media Marketing Is Working", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module5/video05.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module5/5.webp", "plan_ids": [1], "sort_order": 4 },
-    { "title": "Why You Need to Increase Your Engagement, Not Your Followers", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module6/video06.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module6/6.webp", "plan_ids": [1], "sort_order": 5 },
-    { "title": "Easy Ways to Update Your Social Media Marketing Strategy", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module7/video07.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module7/7.webp", "plan_ids": [1], "sort_order": 6 },
-    { "title": "How Collaboration Can Improve Your Social Media Marketing and Gain New Followers", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module8/video08.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module8/8.webp", "plan_ids": [1], "sort_order": 7 },
-    { "title": "5 Quick Tips to Set Up Your Social Media Marketing", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module9/video09.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module9/9.webp", "plan_ids": [1], "sort_order": 8 },
-    { "title": "How to Use Social Media Marketing to Develop Your Brand", "type": "video", "category": "Social Media Growth Essentials", "content_url": "https://learnsocialai.net/assets/1/Module10/video10.mp4", "thumbnail_url": "https://learnsocialai.net/assets/1/Module10/10.webp", "plan_ids": [1], "sort_order": 9 }
+  "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!": [
+    {
+      "title": "A New Way to Think About SEO",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 0,
+      "duration_seconds": 770.671
+    },
+    {
+      "title": "Find Your Niche & See SEO in Action",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 1,
+      "duration_seconds": 1016.71
+    },
+    {
+      "title": "Google + YouTube Search Secrets",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/05_06GoogleandYouTubesearchsecretswithWordPress-210201-115045.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 2,
+      "duration_seconds": 325.799
+    },
+    {
+      "title": "YouTube Ranking Tips & Shortcuts",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/07_08YouTubesearchsecretsshortcutsandpowerrankingtips-210201-115045.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 3,
+      "duration_seconds": 430.057
+    },
+    {
+      "title": "Content Strategy & Keyword Research",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 4,
+      "duration_seconds": 879.062
+    },
+    {
+      "title": "Grow Your Organic Search Traffic",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/11_12HowamIgettingmyorganicsearchtraffictogroweverymonth-210201-115133.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 5,
+      "duration_seconds": 1194.806
+    },
+    {
+      "title": "Why This SEO Strategy Works",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/12_13Whythisstrategyworkssowell-210201-115133.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 6,
+      "duration_seconds": 1135.409
+    },
+    {
+      "title": "Put Your SEO Strategy into Practice",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/13_14Handsonwiththedetailsofexecutingthisstrategy-210201-115133.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 7,
+      "duration_seconds": 1194.852
+    },
+    {
+      "title": "Convert Website Traffic with Hello Bar",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/14_15Hellobaruseforconvertingtrafficonyourwebsite-210201-115238.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 8,
+      "duration_seconds": 644.632
+    },
+    {
+      "title": "Fix Google Webmaster Errors",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/16_17FixingerrorsshowninGooglewebmastertoolstheeasyway-210201-115410.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-10.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 9,
+      "duration_seconds": 159.126
+    },
+    {
+      "title": "Get Your Website Indexed by Google",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/18_19HowtogetGoogletoimmediatelyindexyourwebsite-210201-115410.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-11.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 10,
+      "duration_seconds": 170.3
+    },
+    {
+      "title": "Understand Your Search Queries",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/19_20Googlewebmastertoolssearchqueriesexplainedindepth-210201-115410.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-12.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 11,
+      "duration_seconds": 817.644
+    },
+    {
+      "title": "Find & Remove Broken Links",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/24_25DeadlinkcheckerfollowupNearlyallbadlinksremoved-210201-115518.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-13.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 12,
+      "duration_seconds": 104.0
+    },
+    {
+      "title": "Track Your Website Growth with Alexa",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/25_26Alexaforsimpleanalyticsandtrackinggrowtheachmonth-210201-115518.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-14.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 13,
+      "duration_seconds": 392.1
+    },
+    {
+      "title": "The Risks of Buying SEO Backlinks",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/27_28UsingFiverrtobuildbacklinksforGooglesearchisveryrisky-210201-115656.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-15.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 14,
+      "duration_seconds": 174.9
+    },
+    {
+      "title": "Why Buying YouTube Views Fails",
+      "type": "video",
+      "category": "Best Google and YouTube Organic Search Engine Optimization or SEO Strategies!",
+      "content_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/30_31BuyingYouTubeviewswillnothelpyourvideosrankhigher-210201-115656.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/Best%20Google%20and%20YouTube%20Organic%20Search%20Engine%20Optimization%20or%20SEO%20Strategies%21/lesson-16.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 15,
+      "duration_seconds": 145.334
+    }
   ],
-  "Digital Marketing for Absolute Beginners": [
-    { "title": "3 Powerful Platforms for Selling Your Products", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module1/video01.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module1/1.webp", "plan_ids": [1], "sort_order": 10 },
-    { "title": "5 Amazingly Powerful Tools for Internet Marketers", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module2/video02.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module2/2.webp", "plan_ids": [1], "sort_order": 11 },
-    { "title": "5 Essential Skills You Should Develop as an Internet Marketer", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module3/video03.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module3/3.webp", "plan_ids": [1], "sort_order": 12 },
-    { "title": "5 Secrets of Successful Affiliate Marketers", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module4/video04.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module4/4.webp", "plan_ids": [1], "sort_order": 13 },
-    { "title": "5 Ways You Can Make Money Online", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module5/video05.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module5/5.webp", "plan_ids": [1], "sort_order": 14 },
-    { "title": "How to Become a Thought Leader", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module6/video06.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module6/6.webp", "plan_ids": [1], "sort_order": 15 },
-    { "title": "How to Get Started With Email Marketing", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module7/video07.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module7/7.webp", "plan_ids": [1], "sort_order": 16 },
-    { "title": "How to Get Traffic to Your Website From Social Media Platforms", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module8/video08.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module8/8.webp", "plan_ids": [1], "sort_order": 17 },
-    { "title": "Top 5 Mistakes That New Internet Marketers Make", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module9/video09.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module9/9.webp", "plan_ids": [1], "sort_order": 18 },
-    { "title": "Top 5 Myths Surrounding Internet Marketing", "type": "video", "category": "Digital Marketing for Absolute Beginners", "content_url": "https://learnsocialai.net/assets/2/Module10/video10.mp4", "thumbnail_url": "https://learnsocialai.net/assets/2/Module10/10.webp", "plan_ids": [1], "sort_order": 19 }
+  "AI for Productivity": [
+    {
+      "title": "Can AI Help With Team Projects? The Answer Might Surprise You",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 16,
+      "duration_seconds": 324.081
+    },
+    {
+      "title": "How To Master the AI Basics",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 17,
+      "duration_seconds": 303.16
+    },
+    {
+      "title": "How To Improve Your Time Management: 5 Ways AI Can Help",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 18,
+      "duration_seconds": 302.046
+    },
+    {
+      "title": "Is AI Great for Communication Between Team Members?",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video10.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video10.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 19,
+      "duration_seconds": 295.753
+    },
+    {
+      "title": "5 Tips To Make AI Your Best Co-Pilot During Challenging Work Projects",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 20,
+      "duration_seconds": 293.663
+    },
+    {
+      "title": "Pros and Cons of Content Creation Using AI Tools",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 21,
+      "duration_seconds": 284.282
+    },
+    {
+      "title": "5 Reasons Why Your Workflow Will Be Easier with AI",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 22,
+      "duration_seconds": 281.426
+    },
+    {
+      "title": "5 Tips That Will Help You Stay On Top Of Your Schedule With AI",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 23,
+      "duration_seconds": 270.141
+    },
+    {
+      "title": "5 Reasons Why AI Isnâ€™t All That Bad When it Comes to Task Management",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 24,
+      "duration_seconds": 264.174
+    },
+    {
+      "title": "5 AI Tips and Tricks You Can Learn Right Now",
+      "type": "video",
+      "category": "AI for Productivity",
+      "content_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ai-for-productivity-video-upgrade/video01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 25,
+      "duration_seconds": 258.067
+    }
   ],
-  "The Social Media Strategy Blueprint": [
-    { "title": "What Social Media Marketing Is and What It Isn't", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module1/Video%201.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module1/1.webp", "plan_ids": [1], "sort_order": 20 },
-    { "title": "8 Reasons Why You Need to Do Social Media Marketing", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module2/Video%202.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module2/2.webp", "plan_ids": [1], "sort_order": 21 },
-    { "title": "Modify Your Social Media Marketing Campaign for Your Business Type", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module3/Video%203.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module3/3.webp", "plan_ids": [1], "sort_order": 22 },
-    { "title": "The Classic Way to Do Social Media Marketing and Why It Is a Waste of Time", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module4/Video%204.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module4/4.webp", "plan_ids": [1], "sort_order": 23 },
-    { "title": "10 Steps to Faster and Easier Modern Social Media Marketing", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module5/Video%205.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module5/5.webp", "plan_ids": [1], "sort_order": 24 },
-    { "title": "How to Do Niche Research and Targeting the Right Way", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module6/Video%206.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module6/6.webp", "plan_ids": [1], "sort_order": 25 },
-    { "title": "Content Curation: Your Secret Social Media Marketing Weapon", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module7/Video%207.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module7/7.webp", "plan_ids": [1], "sort_order": 26 },
-    { "title": "Reverse Engineer Your Competitors' Top Content", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module8/Video%208.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module8/8.webp", "plan_ids": [1], "sort_order": 27 },
-    { "title": "Fine Tune Your Payload Content", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module9/Video%209.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module9/9.webp", "plan_ids": [1], "sort_order": 28 },
-    { "title": "Market Your List Right", "type": "video", "category": "The Social Media Strategy Blueprint", "content_url": "https://learnsocialai.net/assets/3/Module10/Video%2010.mp4", "thumbnail_url": "https://learnsocialai.net/assets/3/Module10/10.webp", "plan_ids": [1], "sort_order": 29 }
+  "How to Start a Freelance Business": [
+    {
+      "title": "How to Write a Captivating Freelance Profile to Score Valuable Clients",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 26,
+      "duration_seconds": 222.099
+    },
+    {
+      "title": "Top Time Management Tips For Freelancers to Maximize Your Productivity",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 27,
+      "duration_seconds": 215.086
+    },
+    {
+      "title": "The 5 Best Ways To Build A Freelance Portfolio",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 28,
+      "duration_seconds": 210.164
+    },
+    {
+      "title": "The Secret to Finding Freelance Work Online",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 29,
+      "duration_seconds": 205.148
+    },
+    {
+      "title": "Top Things to Remember When You Are Becoming a Freelancer",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 30,
+      "duration_seconds": 199.111
+    },
+    {
+      "title": "The Most Effective Platforms to Market Your Freelance Business On",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video10.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video10.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 31,
+      "duration_seconds": 199.111
+    },
+    {
+      "title": "4 Reasons to Persevere With a Freelance Business",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 32,
+      "duration_seconds": 197.207
+    },
+    {
+      "title": "The Top Five Benefits of Being a Freelancer",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 33,
+      "duration_seconds": 197.114
+    },
+    {
+      "title": "5 Reasons Why You Need to Find a Niche as a Freelancer",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 34,
+      "duration_seconds": 195.187
+    },
+    {
+      "title": "Things to Define in Order to Be a Successful Freelancer",
+      "type": "video",
+      "category": "How to Start a Freelance Business",
+      "content_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/how-to-start-a-freelance-business-video-upgrade/video06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 35,
+      "duration_seconds": 182.439
+    }
   ],
-  "Instagram Growth & Marketing Masterclass": [
-    { "title": "Instagram Marketing Basics", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module1/Video%201.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module1/1.webp", "plan_ids": [1], "sort_order": 30 },
-    { "title": "Using Instagram for Business", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module2/Video%202.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module2/2.webp", "plan_ids": [1], "sort_order": 31 },
-    { "title": "Instagram Marketing Opportunities", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module3/Video%203.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module3/3.webp", "plan_ids": [1], "sort_order": 32 },
-    { "title": "Setting Up Your Instagram Account", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module4/Video%204.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module4/4.webp", "plan_ids": [1], "sort_order": 33 },
-    { "title": "Marketing on Instagram Step by Step", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module5/Video%205.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module5/5.webp", "plan_ids": [1], "sort_order": 34 },
-    { "title": "Creating Effective Instagram Posts", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module6/Video%206.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module6/6.webp", "plan_ids": [1], "sort_order": 35 },
-    { "title": "Growing Engagement on Instagram", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module7/Video%207.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module7/7.webp", "plan_ids": [1], "sort_order": 36 },
-    { "title": "Using Instagram Stories", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module8/Video%208.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module8/8.webp", "plan_ids": [1], "sort_order": 37 },
-    { "title": "Instagram for Business", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module9/Video%209.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module9/9.webp", "plan_ids": [1], "sort_order": 38 },
-    { "title": "Instagram Video Marketing", "type": "video", "category": "Instagram Growth & Marketing Masterclass", "content_url": "https://learnsocialai.net/assets/4/Module10/Video%2010.mp4", "thumbnail_url": "https://learnsocialai.net/assets/4/Module10/10.webp", "plan_ids": [1], "sort_order": 39 }
+  "Simple Productivity": [
+    {
+      "title": "Top 7 Tools for Productivity",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video10.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video10.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 36,
+      "duration_seconds": 320.11
+    },
+    {
+      "title": "The Top 5 Books About Productivity to Read This Year",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 37,
+      "duration_seconds": 291.108
+    },
+    {
+      "title": "Being Productive and Creative",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 38,
+      "duration_seconds": 268.121
+    },
+    {
+      "title": "Distractions to Cut Out if You Want to be Productive",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 39,
+      "duration_seconds": 256.093
+    },
+    {
+      "title": "Bust Productivity by Eating the Frog",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 40,
+      "duration_seconds": 249.196
+    },
+    {
+      "title": "Master Your Time at the Office with The Pomodoro Method",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 41,
+      "duration_seconds": 226.348
+    },
+    {
+      "title": "Automate Your Life With Routines",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 42,
+      "duration_seconds": 220.613
+    },
+    {
+      "title": "Productivity Starts with Small Steps",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 43,
+      "duration_seconds": 220.404
+    },
+    {
+      "title": "How to Automate Your Life",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 44,
+      "duration_seconds": 209.096
+    },
+    {
+      "title": "Breaks: The Secret to Productivity",
+      "type": "video",
+      "category": "Simple Productivity",
+      "content_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/simple-productivity-video-course/video03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 45,
+      "duration_seconds": 146.588
+    }
   ],
-  "Social Media Visual Design": [
-    { "title": "Introduction to the Course", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module1/Lecture%201%20-%20%20Introduction%20To%20The%20Course.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module1/1.webp", "plan_ids": [1], "sort_order": 40 },
-    { "title": "The Structure of the Course", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module2/Lecture%202%20-%20The%20Structure%20Of%20The%20Course.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module2/2.webp", "plan_ids": [1], "sort_order": 41 },
-    { "title": "Social Media Image Maker", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module3/Lecture%203%20-%20Social%20Media%20Image%20Maker.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module3/3.webp", "plan_ids": [1], "sort_order": 42 },
-    { "title": "Social Images Resizer", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module4/Lecture%204%20-%20Social%20Images%20Resizer.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module4/4.webp", "plan_ids": [1], "sort_order": 43 },
-    { "title": "How to Use BeFunky", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module5/Lecture%205%20-%20How%20To%20Use%20Befunky.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module5/5.webp", "plan_ids": [1], "sort_order": 44 },
-    { "title": "Creating Collages", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module6/Lecture%206%20-%20Creating%20Collages.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module6/6.webp", "plan_ids": [1], "sort_order": 45 },
-    { "title": "Skyrocket Your Engagement With BeFunky Designer", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module7/Lecture%207%20-%20Skyrocket%20your%20engagement%20with%20Befunky%20Designer.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module7/7.webp", "plan_ids": [1], "sort_order": 46 },
-    { "title": "Using Canva, the Most Efficient Tool", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module8/Lecture%208%20-%20Using%20Canva,%20the%20most%20efficient%20tool.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module8/8.webp", "plan_ids": [1], "sort_order": 47 },
-    { "title": "Snappa.io: Proven Templates", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module9/Lecture%20%209%20-Sanppa.io%20-%20Proven%20Templates.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module9/9.webp", "plan_ids": [1], "sort_order": 48 },
-    { "title": "Relay: Graphics That Design Themselves", "type": "video", "category": "Social Media Visual Design", "content_url": "https://learnsocialai.net/assets/5/Module10/Lecture%2010%20-%20Relay.mp4", "thumbnail_url": "https://learnsocialai.net/assets/5/Module10/10.webp", "plan_ids": [1], "sort_order": 49 }
+  "Solopreneur Success": [
+    {
+      "title": "5 Tips for Using Social Media to Promote Your Solopreneur Business",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 46,
+      "duration_seconds": 237.517
+    },
+    {
+      "title": "5 Best Free Resources For Solopreneurs",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 47,
+      "duration_seconds": 236.24
+    },
+    {
+      "title": "Top 5 Solopreneur Ideas to Try at Home",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video10.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video10.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 48,
+      "duration_seconds": 235.079
+    },
+    {
+      "title": "5 Helpful Tax Tips All Solopreneurs Should Know",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 49,
+      "duration_seconds": 233.616
+    },
+    {
+      "title": "5 Pandemic-Safe Solopreneur Networking Ideas",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 50,
+      "duration_seconds": 228.113
+    },
+    {
+      "title": "3 Amazing Solopreneur Success Stories",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 51,
+      "duration_seconds": 220.334
+    },
+    {
+      "title": "Staying Motivated as a Solopreneur",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 52,
+      "duration_seconds": 217.107
+    },
+    {
+      "title": "5 Amazing Tips Successful Solopreneurs Want to Keep Secret",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 53,
+      "duration_seconds": 213.206
+    },
+    {
+      "title": "3 Tips For a Healthy Work-to-Break Ratio as a Solopreneur",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 54,
+      "duration_seconds": 207.099
+    },
+    {
+      "title": "4 Shocking Ways Your Children Can Help Grow Your Solopreneur Business",
+      "type": "video",
+      "category": "Solopreneur Success",
+      "content_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/solopreneur-success-video-upgrade/video03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 55,
+      "duration_seconds": 203.662
+    }
   ],
-  "Social Influence & Personal Branding": [
-    { "title": "3 Ways to Use Google Plus for Better Search Engine Rankings", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module1/video01.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module1/1.webp", "plan_ids": [1], "sort_order": 50 },
-    { "title": "5 Keys to an Effective Instagram Marketing Campaign", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module2/video02.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module2/2.webp", "plan_ids": [1], "sort_order": 51 },
-    { "title": "Advanced Social Media Marketing Tactics to Get a Ton of Followers", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module3/video03.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module3/3.webp", "plan_ids": [1], "sort_order": 52 },
-    { "title": "How to Set Up Your First Facebook Live Stream", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module4/video04.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module4/4.webp", "plan_ids": [1], "sort_order": 53 },
-    { "title": "Personal Branding in the Modern Day of Social Media", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module5/video05.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module5/5.webp", "plan_ids": [1], "sort_order": 54 },
-    { "title": "Quickest Ways to Piggyback off of Instagram Influencers", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module6/video06.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module6/6.webp", "plan_ids": [1], "sort_order": 55 },
-    { "title": "Tips to Creating Headlines That Will Click With Your Audience", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module7/video07.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module7/7.webp", "plan_ids": [1], "sort_order": 56 },
-    { "title": "Top 5 Advantages to Marketing Through Social Media", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module8/video08.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module8/8.webp", "plan_ids": [1], "sort_order": 57 },
-    { "title": "Top 5 Facebook Marketing Mistakes You Need to Avoid", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module9/video09.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module9/9.webp", "plan_ids": [1], "sort_order": 58 },
-    { "title": "Where to Find Free Graphics and Images for Your Social Posts", "type": "video", "category": "Social Influence & Personal Branding", "content_url": "https://learnsocialai.net/assets/6/Module10/video10.mp4", "thumbnail_url": "https://learnsocialai.net/assets/6/Module10/10.webp", "plan_ids": [1], "sort_order": 59 }
+  "Virtual Summit Secrets": [
+    {
+      "title": "5 myths about launching a virtual summit",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 56,
+      "duration_seconds": 290.18
+    },
+    {
+      "title": "5 Mistakes to Avoid when Hosting a Virtual Summit",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 57,
+      "duration_seconds": 289.111
+    },
+    {
+      "title": "Top ten tech tools for launching a virtual summit",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 58,
+      "duration_seconds": 289.111
+    },
+    {
+      "title": "7 Steps to launching your virtual summit",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 59,
+      "duration_seconds": 286.79
+    },
+    {
+      "title": "Five ways to promote a virtual summit.",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 60,
+      "duration_seconds": 285.234
+    },
+    {
+      "title": "Seven reasons why you should launch a virtual summit before an online course",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 61,
+      "duration_seconds": 277.455
+    },
+    {
+      "title": "10 Quick Tips for Launching a Virtual Summit",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 62,
+      "duration_seconds": 275.087
+    },
+    {
+      "title": "7 Benefits of Inviting Speakers To Your Virtual Summit",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 63,
+      "duration_seconds": 269.328
+    },
+    {
+      "title": "What is a Virtual Summit?",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video10.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video10.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 64,
+      "duration_seconds": 269.212
+    },
+    {
+      "title": "Five ways to make money from hosting virtual summits",
+      "type": "video",
+      "category": "Virtual Summit Secrets",
+      "content_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/virtual-summit-secrets-video-upgrade/video03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 65,
+      "duration_seconds": 261.015
+    }
+  ],
+  "Work From Home Productivity": [
+    {
+      "title": "How to Enter and Stay in a Flow State When Working From Home",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 66,
+      "duration_seconds": 165.117
+    },
+    {
+      "title": "5 Tips for Avoiding Procrastination",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 67,
+      "duration_seconds": 164.119
+    },
+    {
+      "title": "How to Create a Highly Productive Work Environment in Your Home Office",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 68,
+      "duration_seconds": 164.119
+    },
+    {
+      "title": "The Perfect Morning Routine for a Productive Working Day",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 69,
+      "duration_seconds": 163.12
+    },
+    {
+      "title": "The Top Tools and Apps for Getting More Work Done From Home",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 70,
+      "duration_seconds": 162.61
+    },
+    {
+      "title": "How to Deal With Small Tasks and Prevent Overwhelm",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 71,
+      "duration_seconds": 161.1
+    },
+    {
+      "title": "These 5 Hacks Make Working From Home Much More Enjoyable",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 72,
+      "duration_seconds": 156.108
+    },
+    {
+      "title": "How to Create a Strict Routine When Working From Home",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 73,
+      "duration_seconds": 151.092
+    },
+    {
+      "title": "Why You Should Tackle the Biggest Challenge First",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video10.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video10.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 74,
+      "duration_seconds": 147.099
+    },
+    {
+      "title": "How to Deal With Loneliness and Social Isolation When You Work From Home",
+      "type": "video",
+      "category": "Work From Home Productivity",
+      "content_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/work-from-home-productivity-video-upgrade/video04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 75,
+      "duration_seconds": 142.083
+    }
+  ],
+  "Productivity Mastery": [
+    {
+      "title": "Making Right Decisions & Giving Up to Get Things Done",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video11.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video11-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 76,
+      "duration_seconds": 780.7
+    },
+    {
+      "title": "Developing Successful Habits",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video02-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 77,
+      "duration_seconds": 699.757
+    },
+    {
+      "title": "Blogger Journaling Method, Action Steps & Conclusion",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video12.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video12-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 78,
+      "duration_seconds": 665.901
+    },
+    {
+      "title": "Tackling Big Goals",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video04-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 79,
+      "duration_seconds": 527.858
+    },
+    {
+      "title": "The Optimist Mindset",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video09-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 80,
+      "duration_seconds": 513.601
+    },
+    {
+      "title": "Upgrading Decisions",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video05-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 81,
+      "duration_seconds": 439.391
+    },
+    {
+      "title": "Tweak for Big Wins",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video08-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 82,
+      "duration_seconds": 433.632
+    },
+    {
+      "title": "Productivity in Business & Winning the Outer Victory",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video01-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 83,
+      "duration_seconds": 425.14
+    },
+    {
+      "title": "Saving Time",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video06-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 84,
+      "duration_seconds": 402.726
+    },
+    {
+      "title": "Tools for Management & Winning Inner Victory",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video07-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 85,
+      "duration_seconds": 369.12
+    },
+    {
+      "title": "The 'B' Word",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video10.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video10-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 86,
+      "duration_seconds": 368.5
+    },
+    {
+      "title": "Start and Finish Projects",
+      "type": "video",
+      "category": "Productivity Mastery",
+      "content_url": "https://futureworkacademy.net/assets/ProductivityMastery/video03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/ProductivityMastery/video03-browser.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 87,
+      "duration_seconds": 356.124
+    }
+  ],
+  "zoom meeting master class": [
+    {
+      "title": "The Power of Zoom Webinars",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%205.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 88,
+      "duration_seconds": 497.929
+    },
+    {
+      "title": "Introduction & What Is Zoom?",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%201.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 89,
+      "duration_seconds": 487.83
+    },
+    {
+      "title": "Zoom Tips and Tricks",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%204.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 90,
+      "duration_seconds": 479.399
+    },
+    {
+      "title": "Getting Started with Zoom",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%203.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 91,
+      "duration_seconds": 424.53
+    },
+    {
+      "title": "Setting Up and Scheduling Your Zoom Webinars",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%206.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 92,
+      "duration_seconds": 373.934
+    },
+    {
+      "title": "Why You Need to Use Zoom in Your Business",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%202.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 93,
+      "duration_seconds": 351.875
+    },
+    {
+      "title": "Personal Strategies for Increasing Engagement with Zoom",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%207.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 94,
+      "duration_seconds": 266.426
+    },
+    {
+      "title": "Zoom for Business Best Practices",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%209.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 95,
+      "duration_seconds": 172.292
+    },
+    {
+      "title": "Things to Do in Zoom Meetings to Increase Engagement",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Chapter%208.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/chapter08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 96,
+      "duration_seconds": 91.533
+    },
+    {
+      "title": "Introduction",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Introduction.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/introduction.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 97,
+      "is_active": false,
+      "duration_seconds": 89.931
+    },
+    {
+      "title": "Conclusion",
+      "type": "video",
+      "category": "zoom meeting master class",
+      "content_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/Conclusion.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/zoom%20meeting%20masterclass/conclusion.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 98,
+      "duration_seconds": 28.746
+    }
+  ],
+  "Smart Time Launchpad": [
+    {
+      "title": "Automate Your Tasks",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/07STL-AutomateTasks.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/07STL-AutomateTasks.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 99,
+      "duration_seconds": 918.906
+    },
+    {
+      "title": "Work with Your Energy Highs and Lows",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/03STL-HighLow.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/03STL-HighLow.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 100,
+      "duration_seconds": 664.625
+    },
+    {
+      "title": "The Pomodoro Technique",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/06STL-Pomodoro.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/06STL-Pomodoro.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 101,
+      "duration_seconds": 628.1
+    },
+    {
+      "title": "Outline Your Day: What Your Day Really Looks Like",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/02STL-OutlineDay.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/02STL-OutlineDay.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 102,
+      "duration_seconds": 551.567
+    },
+    {
+      "title": "Time Management Tools",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/05STL-Tools.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/05STL-Tools.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 103,
+      "duration_seconds": 495.026
+    },
+    {
+      "title": "Introduction to Smart Time Management",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/01STL-Intro.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/01STL-Intro.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 104,
+      "duration_seconds": 406.976
+    },
+    {
+      "title": "The Truth About Multitasking",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/04STL-Multitasking.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/04STL-Multitasking.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 105,
+      "duration_seconds": 334.646
+    },
+    {
+      "title": "Automate Your Email",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/08STL-AutomateEmail.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/08STL-AutomateEmail.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 106,
+      "duration_seconds": 282.935
+    },
+    {
+      "title": "Automate Twitter and Facebook Posts",
+      "type": "video",
+      "category": "Smart Time Launchpad",
+      "content_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/09STL-AutomateSocial.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/smart-time%20-launchpad/09STL-AutomateSocial.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 107,
+      "duration_seconds": 249.475
+    }
+  ],
+  "The Organized Life": [
+    {
+      "title": "Clearing Your Mind: Happiness & an Organized Mind",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson08.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson08.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 108,
+      "duration_seconds": 567.29
+    },
+    {
+      "title": "A Guide to Organizing Your Home",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson03.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson03.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 109,
+      "duration_seconds": 474.686
+    },
+    {
+      "title": "Introduction & The Clutter Effect",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson01.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson01.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 110,
+      "duration_seconds": 446.013
+    },
+    {
+      "title": "Organize Your Workplace for Better Productivity",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson04.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson04.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 111,
+      "duration_seconds": 369.34
+    },
+    {
+      "title": "Organizing Your Friendships for Clarity",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson07.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson07.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 112,
+      "duration_seconds": 314.468
+    },
+    {
+      "title": "Is Your Life Disorganized?",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson05.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson05.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 113,
+      "duration_seconds": 297.982
+    },
+    {
+      "title": "Cluttered Home, Cluttered Mind: How to Reduce the Mess",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson02.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson02.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 114,
+      "duration_seconds": 255.838
+    },
+    {
+      "title": "A Guide to Organizing Your Life",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson06.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson06.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 115,
+      "duration_seconds": 244.228
+    },
+    {
+      "title": "Conclusion: Living an Organized Life",
+      "type": "video",
+      "category": "The Organized Life",
+      "content_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson09.mp4",
+      "thumbnail_url": "https://futureworkacademy.net/assets/the%20organized%20life%20video/lesson09.webp",
+      "plan_ids": [
+        1,
+        2,
+        3
+      ],
+      "sort_order": 116,
+      "duration_seconds": 115.961
+    }
   ]
 }

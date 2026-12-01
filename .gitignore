@@ -1,3 +1,6 @@
 .env
 node_modules
 dist
+library_data
+library_items.json
+library_items.json

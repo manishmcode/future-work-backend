@@ -7,16 +7,21 @@ export interface LibraryItem {
     category: string;
     thumbnail_url: string | null;
     content_url: string;
+    language: string | null;
     is_active: boolean;
     sort_order: number;
+    duration_seconds: number | null;
     created_at: Date;
     updated_at: Date;
 }
 
 export interface LibraryCourseCard {
+    duration_seconds: number | null;
+    language: string | null;
     title: string;
     image: string;
     link: string;
+    type: string;
     plan_ids: number[];
 }
 
@@ -26,6 +31,8 @@ export interface LibraryCourseRow {
 }
 
 export interface EbookJsonItem {
+    duration_seconds?: number | null;
+    language?: string | null;
     title?: string;
     type: string;
     category: string;
@@ -38,6 +45,7 @@ export interface EbookJsonItem {
 }
 
 export interface LibraryItemImportPayload {
+    duration_seconds: number | null;
     plan_ids: number[];
     title: string;
     description: null;
@@ -45,6 +53,7 @@ export interface LibraryItemImportPayload {
     category: string;
     thumbnail_url: string | null;
     content_url: string;
+    language: string | null;
     is_active: boolean;
     sort_order: number;
 }

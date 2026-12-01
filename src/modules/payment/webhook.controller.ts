@@ -53,11 +53,11 @@ function getTenantReferenceSessionToken(payload: Record<string, unknown>): strin
 
     // format: future-work-<userId>-<sessionToken>
     const parts = tenantRef.split("-");
-    if (parts.length < 3) {
+    if (parts.length < 4) {
         return null;
     }
 
-    return parts.slice(2).join("-") || null;
+    return parts.slice(3).join("-") || null;
 }
 
 function getStringValue(payload: Record<string, unknown>, keys: string[]): string | null {
