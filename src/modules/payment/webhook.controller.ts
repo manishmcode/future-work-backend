@@ -21,6 +21,11 @@ import {
 } from "../subscription/subscription.repository";
 import { createUser, findUserByEmail, updateUserPlanId } from "../user/user.repository";
 import { getPlans } from "../plans/plans.repository";
+import {
+    createWebhookLog,
+    updateWebhookLog,
+    type CreateWebhookLogData,
+} from "./webhook-log.repository";
 
 const ORDER_WEBHOOK_BILLING_FREQUENCY = "MONTHLY";
 
@@ -339,33 +344,70 @@ async function createSubscriptionFromOrderWebhook(
     });
 }
 
-function getRawBodyAndPayload(req: Request): { rawBody: Buffer; payload: Record<string, unknown> } | null {
+function getRawBody(req: Request): Buffer | null {
     const body = req.body as unknown;
 
     if (Buffer.isBuffer(body)) {
-        if (body.length === 0) {
-            return null;
-        }
-
-        const payload = JSON.parse(body.toString("utf8")) as Record<string, unknown>;
-        return { rawBody: body, payload };
+        return body.length > 0 ? body : null;
     }
 
     if (typeof body === "string") {
-        if (!body.trim()) {
-            return null;
-        }
-
-        const payload = JSON.parse(body) as Record<string, unknown>;
-        return { rawBody: Buffer.from(body, "utf8"), payload };
+        return body.trim() ? Buffer.from(body, "utf8") : null;
     }
 
     if (body && typeof body === "object") {
-        const payload = body as Record<string, unknown>;
-        return { rawBody: Buffer.from(JSON.stringify(payload), "utf8"), payload };
+        return Buffer.from(JSON.stringify(body), "utf8");
     }
 
     return null;
+}
+
+// Only these headers are stored in webhook_logs.headers. Never add authorization or secrets.
+const LOGGED_WEBHOOK_HEADERS = [
+    "content-type",
+    "user-agent",
+    "x-catalystpay-event",
+    "x-forwarded-for",
+    "x-request-id",
+] as const;
+
+function pickLoggedHeaders(headers: Request["headers"]): Record<string, string> {
+    const result: Record<string, string> = {};
+
+    for (const name of LOGGED_WEBHOOK_HEADERS) {
+        const value = headers[name];
+
+        if (typeof value === "string") {
+            result[name] = value;
+        } else if (Array.isArray(value)) {
+            result[name] = value.join(", ");
+        }
+    }
+
+    return result;
+}
+
+function formatErrorForLog(error: unknown): string {
+    if (error instanceof Error) {
+        return `${error.message}\n${error.stack ?? ""}`.trim();
+    }
+
+    return String(error);
+}
+
+async function respondRejected(
+    res: Response,
+    base: Omit<CreateWebhookLogData, "status">,
+    httpStatus: number,
+    message: string,
+): Promise<void> {
+    await createWebhookLog({
+        ...base,
+        status: "rejected",
+        http_status: httpStatus,
+        error_message: message,
+    });
+    res.status(httpStatus).json({ success: false, message });
 }
 
 async function ensureSubscriptionFromPaymentSession(
@@ -657,53 +699,94 @@ export async function catalystWebhookController(
     try {
         console.log("[webhook] Incoming Catalyst webhook request");
 
-        let parsedBody: { rawBody: Buffer; payload: Record<string, unknown> } | null;
-        try {
-            parsedBody = getRawBodyAndPayload(req);
-        } catch {
-            console.warn("[webhook] Failed to parse JSON body");
-            res.status(400).json({ success: false, message: "Invalid JSON body" });
-            return;
-        }
+        const signature =
+            (req.headers["x-catalystpay-signature"] as string | undefined) ??
+            (req.headers["X-CatalystPay-Signature"] as string | undefined);
+        const eventType =
+            (req.headers["x-catalystpay-event"] as string | undefined) ??
+            (req.headers["X-CatalystPay-Event"] as string | undefined) ??
+            "unknown";
+        console.log(`[webhook] Event header: ${eventType}`);
 
-        if (!parsedBody) {
+        // Shared log fields for every row written for this request.
+        const logBase: Omit<CreateWebhookLogData, "status"> = {
+            event_type: eventType,
+            route_path: req.originalUrl,
+            headers: pickLoggedHeaders(req.headers),
+        };
+
+        const rawBody = getRawBody(req);
+
+        if (!rawBody) {
             console.warn("[webhook] Empty or invalid body received", {
                 body_type: typeof req.body,
                 is_buffer: Buffer.isBuffer(req.body),
             });
-            res.status(400).json({ success: false, message: "Empty or invalid body" });
+            await respondRejected(res, logBase, 400, "Empty or invalid body");
             return;
         }
 
-        const { rawBody, payload } = parsedBody;
-
-        const signature =
-            (req.headers["x-catalystpay-signature"] as string | undefined) ??
-            (req.headers["X-CatalystPay-Signature"] as string | undefined);
-        const eventType = (req.headers["x-catalystpay-event"] as string) ?? (req.headers["X-CatalystPay-Event"] as string) ?? "unknown";
-        console.log(`[webhook] Event header: ${eventType}`);
+        let payload: Record<string, unknown>;
+        try {
+            payload = JSON.parse(rawBody.toString("utf8")) as Record<string, unknown>;
+        } catch {
+            console.warn("[webhook] Failed to parse JSON body");
+            await respondRejected(res, { ...logBase, raw_body: rawBody.toString("utf8") }, 400, "Invalid JSON body");
+            return;
+        }
 
         if (!env.CATALYST_WEBHOOK_SECRET) {
             console.error("[webhook] CATALYST_WEBHOOK_SECRET is not configured");
-            res.status(503).json({ success: false, message: "Webhook verification is not configured" });
+            await respondRejected(
+                res,
+                { ...logBase, signature_valid: null, payload },
+                503,
+                "Webhook verification is not configured",
+            );
             return;
         }
         if (!signature) {
             console.warn("[webhook] Missing signature header");
-            res.status(401).json({ success: false, message: "Missing signature" });
+            await respondRejected(res, { ...logBase, signature_valid: false, payload }, 401, "Missing signature");
             return;
         }
         if (!verifyWebhookSignature(rawBody, signature, env.CATALYST_WEBHOOK_SECRET)) {
             console.warn("[webhook] Invalid signature received");
-            res.status(401).json({
-                success: false, message: "Invalid signature"
-            });
+            await respondRejected(res, { ...logBase, signature_valid: false, payload }, 401, "Invalid signature");
             return;
         }
 
         console.log("[webhook] Payload received:", JSON.stringify(payload, null, 2));
 
-        const message = await processWebhookEvent(eventType, payload, req.originalUrl);
+        // Logging is best-effort: createWebhookLog returns null instead of throwing,
+        // and updateWebhookLog does nothing when logId is null.
+        const logId = await createWebhookLog({
+            ...logBase,
+            status: "received",
+            signature_valid: true,
+            payload,
+        });
+
+        let message: string | void;
+        try {
+            message = await processWebhookEvent(eventType, payload, req.originalUrl);
+        } catch (error) {
+            await updateWebhookLog(logId, {
+                status: "failed",
+                http_status: 500,
+                processed_at: new Date(),
+                error_message: formatErrorForLog(error),
+            });
+            throw error;
+        }
+
+        await updateWebhookLog(logId, {
+            status: "processed",
+            http_status: 200,
+            processed_at: new Date(),
+            error_message: message ?? null,
+        });
+
         console.log("[webhook] Acknowledging processed webhook with 200 response");
         res.status(200).json({ received: true, ...(message ? { message } : {}) });
     } catch (error) {
