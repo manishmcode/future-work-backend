@@ -16,6 +16,9 @@ app.use(cors());
 app.use("/future-work-api/webhooks", express.raw({ type: "application/json" }));
 app.use("/future-work-api/transaction-status", express.raw({ type: "application/json" }));
 app.use("/future-work-api/status-change", express.raw({ type: "application/json" }));
+app.use("/future-work-api/subscription-create", express.raw({ type: "application/json" }));
+app.use("/future-work-api/order-created", express.raw({ type: "application/json" }));
+app.use("/future-work-api/order-status-change", express.raw({ type: "application/json" }));
 
 
 

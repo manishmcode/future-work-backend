@@ -169,6 +169,22 @@ export function verifyWebhookSignature(rawBody: Buffer, signature: string, secre
     }
 }
 
+export async function setCatalystSubscriptionCredentials(
+    subscriptionId: string,
+    credentials: { username: string; password: string },
+): Promise<void> {
+    const response = await fetch(
+        `${env.CATALYST_BASE_URL}/subscriptions/${encodeURIComponent(subscriptionId)}/credentials/`,
+        {
+            method: "POST",
+            headers: apiHeaders(),
+            body: JSON.stringify(credentials),
+            signal: AbortSignal.timeout(10000),
+        },
+    );
+    if (!response.ok) throw new AppError("Unable to deliver subscription credentials", 502);
+}
+
 // ---------------------------------------------------------------------------
 // Create a payment session
 // ---------------------------------------------------------------------------

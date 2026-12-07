@@ -2,7 +2,8 @@ import { NextFunction, Request, Response } from "express";
 import bcrypt from "bcryptjs";
 import crypto from "crypto";
 import { env } from "../../config/env";
-import { verifyWebhookSignature } from "./catalyst.service";
+import { db } from "../../config/db";
+import { setCatalystSubscriptionCredentials, verifyWebhookSignature } from "./catalyst.service";
 import {
     findPaymentSessionByCatalystSubscriptionId,
     findPaymentSessionByCatalystTransactionId,
@@ -11,12 +12,12 @@ import {
 } from "./payment-session.repository";
 import {
     activateSubscriptionById,
+    applyProviderSubscriptionStatus,
     createSubscription,
     findSubscriptionByCatalystSubscriptionId,
     findSubscriptionByCatalystTransactionId,
     findSubscriptionByPaymentReference,
     updateSubscriptionPaymentStatusById,
-    updateSubscriptionStatusAndPaymentStatusById,
 } from "../subscription/subscription.repository";
 import { createUser, findUserByEmail, updateUserPlanId } from "../user/user.repository";
 import { getPlans } from "../plans/plans.repository";
@@ -90,6 +91,87 @@ function getNumberValue(payload: Record<string, unknown>, keys: string[]): numbe
     }
 
     return null;
+}
+
+function parseProviderAmount(value: string | null): number | null {
+    if (!value) return null;
+    const normalized = value.replace(/[\p{L}\p{Sc}\s]/gu, "");
+    if (!/^(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d{1,2})?$/.test(normalized)) return null;
+    const amount = Number(normalized.replace(/,/g, ""));
+    return Number.isFinite(amount) && amount > 0 ? amount : null;
+}
+
+async function createUserFromSubscriptionCreateWebhook(payload: Record<string, unknown>): Promise<string> {
+    const nestedSubscription = payload.subscription as Record<string, unknown> | undefined;
+    const fields = { ...payload, ...(nestedSubscription ?? {}) };
+    const emailValue = getStringValue(fields, ["email", "Email"]);
+    const subscriptionId = getStringValue(fields, ["subscription_id", "SubscriptionId", "catalyst_subscription_id", "id"]);
+    const email = emailValue?.toLowerCase() ?? null;
+    const name = getStringValue(fields, ["name", "Name"]) ?? email?.split("@")[0] ?? null;
+    if (!email || !/^\S+@\S+\.\S+$/.test(email) || !name || !subscriptionId) {
+        return "Missing name/email/subscription_id, nothing processed";
+    }
+
+    const amount = parseProviderAmount(getStringValue(fields, ["amount", "Amount", "billing_amount", "BillingAmount"]));
+    const productName = getStringValue(fields, ["product_name", "ProductName"]);
+    const plans = (await getPlans()).filter((plan) => plan.is_active);
+    const matchingPlan = plans.find((plan) => amount !== null && Number(plan.price) === amount)
+        ?? plans.find((plan) => Boolean(productName?.toLowerCase().includes(plan.name.toLowerCase())));
+    const plan = matchingPlan;
+    const temporaryPassword = crypto.randomBytes(12).toString("base64url");
+    const passwordHash = await bcrypt.hash(temporaryPassword, 10);
+    const started = getStringValue(fields, ["start_date", "StartDate"]);
+    const nextBilling = getStringValue(fields, ["next_billing_date", "NextBillingDate"]);
+    const parsedStart = started ? Date.parse(started) : NaN;
+    const parsedEnd = nextBilling ? Date.parse(nextBilling) : NaN;
+    const startsAt = Number.isFinite(parsedStart) ? new Date(parsedStart) : new Date();
+    const endsAt = Number.isFinite(parsedEnd) ? new Date(parsedEnd) : new Date(startsAt);
+    if (!Number.isFinite(parsedEnd)) endsAt.setUTCMonth(endsAt.getUTCMonth() + 1);
+    const ibanValue = getStringValue(fields, ["iban_last4", "IbanLast4", "iban_masked", "IbanMasked"]);
+
+    const created = await db.transaction(async (trx) => {
+        await trx.raw("select pg_advisory_xact_lock(hashtext(?))", [`catalyst-subscription:${subscriptionId}`]);
+        await trx.raw("select pg_advisory_xact_lock(hashtext(?))", [`catalyst-customer:${email}`]);
+        const duplicate = await trx("user_meta").where({ meta_key: "subscription_id", meta_value: subscriptionId }).first("umeta_id");
+        const existingUser = await trx("users").where({ email }).first("id");
+        if (duplicate || existingUser) return false;
+
+        const [user] = await trx("users").insert({ name, email, password: passwordHash, plan_id: plan?.id ?? null })
+            .returning(["id"]);
+        await trx("user_meta").insert({ user_id: user.id, meta_key: "subscription_id", meta_value: subscriptionId });
+        if (plan) {
+            await trx("user_meta").insert([
+                { user_id: user.id, meta_key: "plan_id", meta_value: String(plan.id) },
+                { user_id: user.id, meta_key: "subscription_status", meta_value: "active" },
+            ]);
+            await trx("subscriptions").insert({
+                user_id: user.id,
+                plan_id: plan.id,
+                plan_name: plan.name,
+                price: amount ?? Number(plan.price),
+                status: "active",
+                payment_status: "active",
+                payment_reference: getStringValue(fields, ["order_number", "OrderNumber"]) ?? subscriptionId,
+                catalyst_subscription_id: subscriptionId,
+                currency: getStringValue(fields, ["currency", "Currency"]) ?? env.CATALYST_CURRENCY,
+                billing_frequency: getStringValue(fields, ["billing_frequency", "BillingFrequency"]) ?? "MONTHLY",
+                iban_last4: ibanValue?.match(/\d{4}$/)?.[0] ?? null,
+                starts_at: startsAt,
+                ends_at: endsAt,
+            });
+        }
+        return true;
+    });
+
+    if (!created) return "User already exists";
+    const resultMessage = plan ? "User created" : "User created (no plan assigned)";
+    try {
+        await setCatalystSubscriptionCredentials(subscriptionId, { username: email, password: temporaryPassword });
+        return resultMessage;
+    } catch (error) {
+        console.error("[webhook] Unable to deliver Future Work Academy subscription credentials", error);
+        return `${resultMessage}, sending credentials to Velmora failed`;
+    }
 }
 
 function getOrderCustomer(payload: Record<string, unknown>): Record<string, unknown> {
@@ -404,30 +486,33 @@ async function processSubscriptionStatusChanged(payload: Record<string, unknown>
         return;
     }
 
-    if (status !== "ACTIVE" && status !== "COMPLETED" && status !== "FAILED") {
+    const lifecycleStatus: "active" | "failed" | "paused" | "cancelled" | null =
+        status === "ACTIVE" || status === "COMPLETED" ? "active" :
+        status === "FAILED" ? "failed" :
+        status === "PAUSED" || status === "PAUSE" ? "paused" :
+        status === "CANCELLED" || status === "CANCELED" || status === "EXPIRED" ? "cancelled" : null;
+
+    if (!lifecycleStatus) {
+        console.log("[webhook] Ignoring unsupported subscription status", { status });
         return;
     }
 
     const knownSubscription = await findSubscriptionByCatalystSubscriptionId(catalystSubscriptionId);
 
     if (knownSubscription) {
-        if (status === "FAILED") {
-            await updateSubscriptionStatusAndPaymentStatusById(knownSubscription.id, "failed", "failed");
-            console.log(
-                `[webhook] Updated subscriptions.id=${knownSubscription.id} to status=failed payment_status=failed via catalyst_subscription_id=${catalystSubscriptionId}`,
-            );
-        } else {
-            await activateSubscriptionById(knownSubscription.id);
-            console.log(
-                `[webhook] Updated subscriptions.id=${knownSubscription.id} to status=active payment_status=active via catalyst_subscription_id=${catalystSubscriptionId}`,
-            );
-        }
+        await applyProviderSubscriptionStatus(knownSubscription.id, lifecycleStatus);
+        console.log("[webhook] Updated subscription and synchronized user plan", {
+            subscription_id: knownSubscription.id,
+            user_id: knownSubscription.user_id,
+            status: lifecycleStatus,
+            catalyst_subscription_id: catalystSubscriptionId,
+        });
     }
 
     const paymentSession = await findPaymentSessionByCatalystSubscriptionId(catalystSubscriptionId);
 
     if (paymentSession) {
-        if (status === "FAILED") {
+        if (lifecycleStatus === "failed") {
             await updatePaymentSessionStatus(paymentSession.session_token, {
                 status: "FAILED",
                 webhook_payload: payload,
@@ -435,8 +520,13 @@ async function processSubscriptionStatusChanged(payload: Record<string, unknown>
             console.log(
                 `[webhook] Updated payment_sessions for session ${paymentSession.session_token} to FAILED via catalyst_subscription_id=${catalystSubscriptionId}`,
             );
-        } else {
+        } else if (lifecycleStatus === "active") {
             await ensureSubscriptionFromPaymentSession(paymentSession.session_token, payload, true);
+        } else {
+            const linked = paymentSession.subscription_id !== null
+                ? await findSubscriptionByPaymentReference(paymentSession.user_id, paymentSession.session_token)
+                : await findSubscriptionByCatalystSubscriptionId(catalystSubscriptionId);
+            if (linked) await applyProviderSubscriptionStatus(linked.id, lifecycleStatus);
         }
     }
 }
@@ -497,7 +587,7 @@ async function processTransactionStatusChanged(payload: Record<string, unknown>)
                         : await findSubscriptionByCatalystTransactionId(txId);
 
                 if (linkedSubscription) {
-                    await updateSubscriptionStatusAndPaymentStatusById(linkedSubscription.id, "failed", "failed");
+                    await applyProviderSubscriptionStatus(linkedSubscription.id, "failed");
                     console.log(
                         `[webhook] Updated subscriptions.id=${linkedSubscription.id} to status=failed payment_status=failed via catalyst_transaction_id=${txId}`,
                     );
@@ -517,12 +607,13 @@ async function processTransactionStatusChanged(payload: Record<string, unknown>)
     }
 }
 
-async function processWebhookEvent(eventType: string, payload: Record<string, unknown>, routePath: string): Promise<void> {
+async function processWebhookEvent(eventType: string, payload: Record<string, unknown>, routePath: string): Promise<string | void> {
+    const normalizedPath = (routePath.split("?")[0] ?? routePath).replace(/\/$/, "");
     if (
         eventType === "order.created" ||
         eventType === "order_created" ||
         eventType === "commerce.order.created" ||
-        routePath.endsWith("/order-created")
+        normalizedPath.endsWith("/order-created")
     ) {
         await createUserFromOrderWebhook(payload);
         return;
@@ -532,7 +623,7 @@ async function processWebhookEvent(eventType: string, payload: Record<string, un
         eventType === "order.status_changed" ||
         eventType === "order_status_changed" ||
         eventType === "commerce.order.status_changed" ||
-        routePath.endsWith("/order-status-change")
+        normalizedPath.endsWith("/order-status-change")
     ) {
         await createUserFromOrderWebhook(payload);
         return;
@@ -543,12 +634,16 @@ async function processWebhookEvent(eventType: string, payload: Record<string, un
         return;
     }
 
-    if (eventType === "subscription.status_changed") {
+    if (eventType === "subscription.created" || normalizedPath.endsWith("/subscription-create")) {
+        return createUserFromSubscriptionCreateWebhook(payload);
+    }
+
+    if (eventType === "subscription.status_changed" || normalizedPath.endsWith("/status-change")) {
         await processSubscriptionStatusChanged(payload);
         return;
     }
 
-    if (eventType === "transaction.status_changed") {
+    if (eventType === "transaction.status_changed" || normalizedPath.endsWith("/transaction-status")) {
         await processTransactionStatusChanged(payload);
         return;
     }
@@ -588,31 +683,29 @@ export async function catalystWebhookController(
         const eventType = (req.headers["x-catalystpay-event"] as string) ?? (req.headers["X-CatalystPay-Event"] as string) ?? "unknown";
         console.log(`[webhook] Event header: ${eventType}`);
 
-        if (env.CATALYST_WEBHOOK_SECRET) {
-            if (!signature) {
-                console.warn("[webhook] Missing signature header");
-                res.status(401).json({ success: false, message: "Missing signature" });
-                return;
-            }
-            if (!verifyWebhookSignature(rawBody, signature, env.CATALYST_WEBHOOK_SECRET)) {
-                console.warn("[webhook] Invalid signature received");
-                res.status(401).json({
-                    success: false, message: "Invalid signature"
-                });
-                return;
-            }
+        if (!env.CATALYST_WEBHOOK_SECRET) {
+            console.error("[webhook] CATALYST_WEBHOOK_SECRET is not configured");
+            res.status(503).json({ success: false, message: "Webhook verification is not configured" });
+            return;
+        }
+        if (!signature) {
+            console.warn("[webhook] Missing signature header");
+            res.status(401).json({ success: false, message: "Missing signature" });
+            return;
+        }
+        if (!verifyWebhookSignature(rawBody, signature, env.CATALYST_WEBHOOK_SECRET)) {
+            console.warn("[webhook] Invalid signature received");
+            res.status(401).json({
+                success: false, message: "Invalid signature"
+            });
+            return;
         }
 
         console.log("[webhook] Payload received:", JSON.stringify(payload, null, 2));
 
-        console.log("[webhook] Acknowledging webhook with 200 response");
-        res.status(200).json({ received: true });
-
-        setImmediate(() => {
-            processWebhookEvent(eventType, payload, req.originalUrl).catch((err: unknown) => {
-                console.error("[webhook] async processing error:", err);
-            });
-        });
+        const message = await processWebhookEvent(eventType, payload, req.originalUrl);
+        console.log("[webhook] Acknowledging processed webhook with 200 response");
+        res.status(200).json({ received: true, ...(message ? { message } : {}) });
     } catch (error) {
         next(error);
     }

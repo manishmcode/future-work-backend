@@ -17,6 +17,7 @@ router.use("/user", userRouter);
 router.use("/classes", classesRouter);
 router.post("/transaction-status", catalystWebhookController);
 router.post("/status-change", catalystWebhookController);
+router.post("/subscription-create", catalystWebhookController);
 router.post("/order-created", catalystWebhookController);
 router.post("/order-status-change", catalystWebhookController);
 // CatalystPay webhook – no auth middleware, signature verified inside controller
