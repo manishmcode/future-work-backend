@@ -18,6 +18,7 @@ import {
     findSubscriptionByCatalystTransactionId,
     findSubscriptionByPaymentReference,
     updateSubscriptionPaymentStatusById,
+    type ProviderSubscriptionStatus,
 } from "../subscription/subscription.repository";
 import { createUser, findUserByEmail, updateUserPlanId } from "../user/user.repository";
 import { getPlans } from "../plans/plans.repository";
@@ -34,6 +35,12 @@ const ORDER_AMOUNT_PLAN_MAP: Record<number, { name: string; fallbackPlanId: numb
     59: { name: "Standard", fallbackPlanId: 3 },
     99: { name: "Premium", fallbackPlanId: 2 },
 };
+
+// CatalystPay may spell a chargeback as CHARGEBACK, CHARGED_BACK, CHARGE-BACK, etc.
+function isChargebackStatus(status: string): boolean {
+    const normalized = status.toUpperCase().replace(/[\s_-]/g, "");
+    return normalized === "CHARGEBACK" || normalized === "CHARGEDBACK";
+}
 
 function generateWebhookUserPassword(): string {
     return crypto.randomBytes(12).toString("base64url");
@@ -528,8 +535,9 @@ async function processSubscriptionStatusChanged(payload: Record<string, unknown>
         return;
     }
 
-    const lifecycleStatus: "active" | "failed" | "paused" | "cancelled" | null =
+    const lifecycleStatus: ProviderSubscriptionStatus | null =
         status === "ACTIVE" || status === "COMPLETED" ? "active" :
+        isChargebackStatus(status) ? "chargeback" :
         status === "FAILED" ? "failed" :
         status === "PAUSED" || status === "PAUSE" ? "paused" :
         status === "CANCELLED" || status === "CANCELED" || status === "EXPIRED" ? "cancelled" : null;
@@ -586,6 +594,24 @@ async function processTransactionStatusChanged(payload: Record<string, unknown>)
         (payload.catalyst_transaction_id as string | undefined) ??
         (payload.transaction_id as string | undefined) ??
         null;
+
+    if (txId && isChargebackStatus(txStatus)) {
+        const byTx = await findPaymentSessionByCatalystTransactionId(txId);
+        const linkedSubscription =
+            byTx && byTx.subscription_id !== null
+                ? await findSubscriptionByPaymentReference(byTx.user_id, byTx.session_token)
+                : await findSubscriptionByCatalystTransactionId(txId);
+
+        if (linkedSubscription) {
+            await applyProviderSubscriptionStatus(linkedSubscription.id, "chargeback");
+            console.log(
+                `[webhook] Updated subscriptions.id=${linkedSubscription.id} to status=chargeback via catalyst_transaction_id=${txId}`,
+            );
+        } else {
+            console.warn(`[webhook] Chargeback received but no subscription found for catalyst_transaction_id=${txId}`);
+        }
+        return;
+    }
 
     if (txId) {
         const byTx = await findPaymentSessionByCatalystTransactionId(txId);

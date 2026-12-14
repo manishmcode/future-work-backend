@@ -229,10 +229,12 @@ export async function updateSubscriptionStatusAndPaymentStatusById(
         });
 }
 
+export type ProviderSubscriptionStatus = "active" | "failed" | "paused" | "cancelled" | "chargeback";
+
 /** Apply a provider lifecycle event and keep users.plan_id aligned with remaining active subscriptions. */
 export async function applyProviderSubscriptionStatus(
     id: number,
-    status: "active" | "failed" | "paused" | "cancelled",
+    status: ProviderSubscriptionStatus,
 ): Promise<void> {
     await db.transaction(async (trx) => {
         const subscription = await trx<Subscription>(SUBSCRIPTIONS_TABLE)
